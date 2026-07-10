@@ -1,5 +1,9 @@
 # llm-finetune-lab
 
+[![tests](https://github.com/agentdynarq/llm-finetune-lab/actions/workflows/tests.yml/badge.svg)](https://github.com/agentdynarq/llm-finetune-lab/actions/workflows/tests.yml)
+![python](https://img.shields.io/badge/python-3.10%2B-blue)
+![license](https://img.shields.io/badge/license-MIT-green)
+
 A small, readable lab for **instruction fine-tuning a language model with LoRA**. It takes a base model, trains lightweight LoRA adapters on a set of instruction/response examples, saves the adapter, and lets you generate with it. The whole thing is plain `transformers` + `peft`, so every step is visible instead of hidden behind a wrapper.
 
 Defaults are set for **TinyLlama-1.1B**, which trains on a free Colab GPU in a few minutes. For a quick check on a laptop with no GPU, you can point it at `distilgpt2`.
